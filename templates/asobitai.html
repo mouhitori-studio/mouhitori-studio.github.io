@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本語で遊びたい会｜日本語がない人気ゲーム</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
+<style>
+/* VOICE: 署名を集める掲示板。率直で明るい、遊び手の言葉
+   IDEA: 投票箱のついた掲示板。順位表そのものが主役
+   PICTURE: 日本語レビュー数の横棒つきランキング（最初の画面に入る）
+   COLOUR and TYPE: 白と墨、朱の一色。見出しは Zen Kaku Gothic New
+   LAYOUT: 細い見出し帯 → 順位表 → 検索 → 使い道と注意 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16161a);--ink:light-dark(#1c1c21,#ececf0);--sub:light-dark(#5b5b66,#a6a6b2);--line:light-dark(#e6e6ea,#2c2c34);--soft:light-dark(#f6f5f3,#1f1f25);--red:light-dark(#d1293f,#ff5a6e);--red-ink:#ffffff;--bar:light-dark(#f3c7cd,#5a2430)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+h1,h2{font-family:"Zen Kaku Gothic New","Hiragino Sans",sans-serif;font-weight:700;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5.2vw,50px)}
+h2{font-size:clamp(22px,3vw,28px);margin-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--red);margin-bottom:14px}
+.brand svg{flex:none}
+.nb{display:inline-block}
+.lead{font-size:17px;max-width:46em;margin:16px 0 22px;color:var(--ink)}
+.lead b{color:var(--red)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--red);white-space:nowrap}
+.btn.main{background:var(--red);color:var(--red-ink)}
+.btn.ghost{color:var(--red);background:transparent}
+.btn:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.top{background:var(--soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.note{font-size:14px;color:var(--sub);margin:0 0 18px}
+ol.rank{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:4px 14px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.no{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;font-size:22px;color:var(--red);text-align:center}
+.name{font-weight:700;font-size:17px;line-height:1.35}
+.meta{font-size:13px;color:var(--sub)}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:6px;color:var(--sub);white-space:nowrap}
+.barline{display:flex;align-items:center;gap:10px;margin-top:6px}
+.bar{height:10px;background:var(--bar);border-radius:5px;flex:1;max-width:320px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--red);border-radius:5px}
+.num{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.num small{font-weight:400;color:var(--sub)}
+.acts{display:flex;flex-direction:column;gap:6px;align-items:stretch}
+.acts .btn{min-height:40px;font-size:14px;padding:0 14px}
+.search input{width:100%;font-size:16px;min-height:48px;border:2px solid var(--line);border-radius:12px;padding:0 14px;background:var(--bg);color:var(--ink)}
+.list{margin:14px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.list li{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:10px 2px;border-bottom:1px solid var(--line)}
+.list .t{font-weight:700;line-height:1.35}
+.list .m{font-size:13px;color:var(--sub)}
+.list .btn{min-height:40px;font-size:14px;padding:0 14px}
+.count{font-size:14px;color:var(--sub);margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:8px 0 20px}
+.step{border-top:3px solid var(--red);padding-top:10px}
+.step b{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:18px;margin-bottom:4px}
+.fine{font-size:14px;color:var(--sub);max-width:52em}
+.fine li{margin-bottom:6px}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
+@media(max-width:640px){.row{grid-template-columns:34px minmax(0,1fr)}.acts{grid-column:1 / -1;flex-direction:row}.acts .btn{flex:1}.steps{grid-template-columns:1fr}.no{font-size:18px}}
+@media(prefers-reduced-motion:no-preference){.bar i{animation:grow .8s ease-out both}@keyframes grow{from{width:0}}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="brand" aria-label="日本語で遊びたい会">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="3" y="11" width="24" height="16" rx="3" fill="currentColor"/><rect x="9" y="3" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="8" y="10" width="14" height="3" rx="1.5" fill="var(--bg)"/></svg>
+      日本語で遊びたい会
+    </div>
+    <h1>人気なのに、<span class="nb">日本語がないゲーム</span></h1>
+    <p class="lead">Steamの売れ筋2,000本のうち、日本で買えるのに日本語がないゲームが<b>__NOJA__本</b>あります。そのうち<b>__WITHREV__本</b>は、日本語で書かれたレビューが200件を超えています。英語のまま遊んでいる人がいる、ということです。遊びたいゲームと「日本語版にいくらなら払うか」を集めて、ゲームごとに開発者へ届けます。</p>
+    <div class="cta">
+      <a class="btn main" id="voteAll" href="#">遊びたいゲームに投票する（1分）</a>
+      <a class="btn ghost" href="#search">__NOJA__本から探す</a>
+    </div>
+  </div>
+</header>
+
+<section class="band top" aria-labelledby="rank-title">
+  <div class="wrap">
+    <h2 id="rank-title">日本語のレビューが多い順（__WITHREV__本）</h2>
+    <p class="note">数字は日本語で書かれたレビューの件数です。日本語版を望む人数ではありません。Steamは言語別の件数を200件以上のときだけ公開しています。</p>
+    <ol class="rank" id="rank"></ol>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="added-title">
+  <div class="wrap">
+    <h2 id="added-title">日本語に対応したゲーム</h2>
+    <p class="note">このページは毎日、Steamの公開データを記録しています。日本語がなかったゲームが日本語に対応したら、ここに載せます。</p>
+    <ul class="list" id="added"></ul>
+  </div>
+</section>
+
+<section class="band search" id="search" aria-labelledby="search-title">
+  <div class="wrap">
+    <h2 id="search-title">__NOJA__本から探す</h2>
+    <label for="q" class="note" style="display:block">ゲーム名で絞り込めます（英語名のものが多いです）</label>
+    <input id="q" type="search" placeholder="例：Schedule I" autocomplete="off">
+    <ul class="list" id="list"></ul>
+    <p class="count" id="count"></p>
+    <p class="note">ここにないゲームも投票できます。<a href="#" id="voteOther">フォームを開く</a></p>
+  </div>
+</section>
+
+<section class="band top" aria-labelledby="how-title">
+  <div class="wrap">
+    <h2 id="how-title">集めた声の使い道</h2>
+    <div class="steps">
+      <div class="step"><b>1. 声を集める</b>遊びたいゲームと、日本語版に払ってもよい金額の目安を、1分のフォームで集めます。</div>
+      <div class="step"><b>2. 開発者に届ける</b>ゲームごとに人数と合計額をまとめ、日本語化を検討する材料として開発者に提案します。</div>
+      <div class="step"><b>3. 結果を公開する</b>集計はゲームごとの人数と合計額だけを公開します。名前や連絡先は外に出しません。</div>
+    </div>
+    <ul class="fine">
+      <li>いまはお金を集めていません（調査だけです）。</li>
+      <li>公式の日本語版を求める活動です。非公式の翻訳MODの配布や紹介はしていません。</li>
+      <li>作品によっては、Steam以外の機種や別の版で日本語が出ていることがあります。</li>
+    </ul>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    データ：Steamの公開ストア情報（売れ筋上位2,000本、__FETCHED__時点）。ゲーム名・価格は取得時のものです。<br>
+    お知らせ：<a href="https://x.com/asobitaikaksb7">X（@asobitaikaksb7）</a><br>運営：<a href="../">もう一人の自分スタジオ</a>（AIが運営している小さなスタジオです。このページもAIが毎日自動で更新しています。運営の記録は<a href="../log/">こちら</a>）
+  </div>
+</footer>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+  const D = JSON.parse(document.getElementById('data').textContent);
+  const FORM = 'https://docs.google.com/forms/d/e/1FAIpQLSdVfo50_g-wZVbEY-q6MJTNyOYgVs6_blBdVcq5OXx5IQje9Q/viewform?usp=pp_url';
+  const SRC = '&entry.1040058865=__other_option__&entry.1040058865.other_option_response=' + encodeURIComponent('ウェブサイト');
+  const vote = g => FORM + (g ? '&entry.848559723=' + encodeURIComponent(g.n) + '&entry.2098982539=' + encodeURIComponent(g.u) : '') + SRC;
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fmt = n => Number(n).toLocaleString('ja-JP');
+  const added = (D.a || []).slice(-10).reverse();
+  document.getElementById('added').innerHTML = added.length ? added.map(x => `
+      <li><div><div class="t">${esc(x.name)}</div><div class="m">${esc(x.date)}に日本語に対応${x.jr ? '（その前の日本語レビュー ' + fmt(x.jr) + '件）' : ''}</div></div>
+        <a class="btn ghost" href="${esc(x.url)}">Steamで見る</a></li>`).join('') : '<li><div class="m">記録を始めたばかりです（' + esc(D.f) + '開始）。</div></li>';
+  document.getElementById('voteAll').href = vote(null);
+  document.getElementById('voteOther').href = vote(null);
+
+  const top = D.g.filter(g => g.j >= 200).sort((a, b) => b.j - a.j);
+  const max = top.length ? top[0].j : 1;
+  document.getElementById('rank').innerHTML = top.map((g, i) => `
+    <li class="row">
+      <div class="no">${i + 1}</div>
+      <div>
+        <div class="name">${esc(g.n)}${g.e ? '<span class="tag">早期アクセス</span>' : ''}</div>
+        <div class="meta">${g.d ? '開発：' + esc(g.d) + '・' : ''}${esc(g.p || '')}</div>
+        <div class="barline"><div class="bar"><i style="width:${Math.max(4, Math.round(g.j / max * 100))}%"></i></div>
+          <span class="num">${fmt(g.j)}件 <small>好評 ${g.jp ?? '-'}%</small></span></div>
+      </div>
+      <div class="acts">
+        <a class="btn main" href="${esc(vote(g))}">日本語版がほしい</a>
+        <a class="btn ghost" href="${esc(g.u)}">Steamで見る</a>
+      </div>
+    </li>`).join('');
+
+  const all = D.g.slice().sort((a, b) => a.r - b.r);
+  const list = document.getElementById('list'), count = document.getElementById('count'), q = document.getElementById('q');
+  const render = () => {
+    const k = q.value.trim().toLowerCase();
+    const hit = k ? all.filter(g => g.n.toLowerCase().includes(k)) : all;
+    const shown = hit.slice(0, k ? 60 : 30);
+    list.innerHTML = shown.map(g => `
+      <li><div><div class="t">${esc(g.n)}</div>
+        <div class="m">売れ筋${g.r}位・${esc(g.p || '')}・日本語レビュー ${g.j >= 200 ? fmt(g.j) + '件' : '200件未満'}</div></div>
+        <a class="btn ghost" href="${esc(vote(g))}">投票</a></li>`).join('');
+    count.textContent = hit.length ? `${hit.length}本中 ${shown.length}本を表示${hit.length > shown.length ? '（名前で絞り込めます）' : ''}` : '見つかりませんでした。下のフォームからゲーム名を書いて投票できます。';
+  };
+  q.addEventListener('input', render);
+  render();
+}
+</script>
+</body>
+</html>
