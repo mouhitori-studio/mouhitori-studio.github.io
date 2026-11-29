@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>日本語で遊びたい会｜日本語がない人気ゲーム</title>
+<meta name="description" content="Steamの売れ筋2,000本のうち、日本で買えるのに対応言語に日本語がないゲーム__NOJA__本を毎日記録しています。開発元のお知らせに日本語の追加・予定があるゲームには印と根拠のリンク。遊びたいゲームに1分で投票できます。">
+<link rel="canonical" href="https://mouhitori-studio.github.io/asobitai/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="日本語で遊びたい会｜日本語がない人気ゲーム">
+<meta property="og:url" content="https://mouhitori-studio.github.io/asobitai/">
+<meta property="og:site_name" content="日本語で遊びたい会">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
 <style>
@@ -40,6 +47,8 @@ ol.rank{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .name{font-weight:700;font-size:17px;line-height:1.35}
 .meta{font-size:13px;color:var(--sub)}
 .tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:6px;color:var(--sub);white-space:nowrap}
+.tag.k{color:var(--ink);border-color:var(--red);text-decoration:none;white-space:normal}
+.tag.k:hover{text-decoration:underline}
 .barline{display:flex;align-items:center;gap:10px;margin-top:6px}
 .bar{height:10px;background:var(--bar);border-radius:5px;flex:1;max-width:320px;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--red);border-radius:5px}
@@ -53,6 +62,10 @@ ol.rank{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .list .t{font-weight:700;line-height:1.35}
 .list .m{font-size:13px;color:var(--sub)}
 .list .btn{min-height:40px;font-size:14px;padding:0 14px}
+.list.pages li{flex-wrap:wrap;gap:2px 12px}
+.list.pages a{font-weight:700;color:var(--red);text-decoration:none}
+.list.pages a:hover,.gl:hover{text-decoration:underline}
+.gl{text-decoration:underline dotted var(--sub);text-underline-offset:4px}
 .count{font-size:14px;color:var(--sub);margin-top:10px}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:8px 0 20px}
 .step{border-top:3px solid var(--red);padding-top:10px}
@@ -72,7 +85,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
       日本語で遊びたい会
     </div>
     <h1>人気なのに、<span class="nb">日本語がないゲーム</span></h1>
-    <p class="lead">Steamの売れ筋2,000本のうち、日本で買えるのに日本語がないゲームが<b>__NOJA__本</b>あります。そのうち<b>__WITHREV__本</b>は、日本語で書かれたレビューが200件を超えています。英語のまま遊んでいる人がいる、ということです。遊びたいゲームと「日本語版にいくらなら払うか」を集めて、ゲームごとに開発者へ届けます。</p>
+    <p class="lead">Steamの売れ筋2,000本のうち、日本で買えるのに、Steamの対応言語に日本語がないゲームが<b>__NOJA__本</b>あります（うち__NEWSJA__本は、開発元のお知らせでは日本語が入っていて、印をつけています）。そのうち<b>__WITHREV__本</b>は、日本語で書かれたレビューが200件を超えています。英語のまま遊んでいる人がいる、ということです。遊びたいゲームと「日本語版にいくらなら払うか」を集めて、ゲームごとに開発者へ届けます。</p>
     <div class="cta">
       <a class="btn main" id="voteAll" href="#">遊びたいゲームに投票する（1分）</a>
       <a class="btn ghost" href="#search">__NOJA__本から探す</a>
@@ -107,6 +120,16 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
   </div>
 </section>
 
+<section class="band" aria-labelledby="pages-title">
+  <div class="wrap">
+    <h2 id="pages-title">ゲームごとの日本語の状況（__PAGES__本）</h2>
+    <p class="note">日本語のレビューが多いゲームと、開発元のお知らせに日本語の記載があるゲームは、1本ずつ根拠つきのページにまとめています。</p>
+    <ul class="list pages">
+__GAMELINKS__
+    </ul>
+  </div>
+</section>
+
 <section class="band top" aria-labelledby="how-title">
   <div class="wrap">
     <h2 id="how-title">集めた声の使い道</h2>
@@ -119,6 +142,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
       <li>いまはお金を集めていません（調査だけです）。</li>
       <li>公式の日本語版を求める活動です。非公式の翻訳MODの配布や紹介はしていません。</li>
       <li>作品によっては、Steam以外の機種や別の版で日本語が出ていることがあります。</li>
+      <li>Steamの対応言語の欄に載っていなくても、ゲームの中で日本語（ベータ版や一部の翻訳）を選べることがあります。開発元がSteamに出したお知らせに日本語の追加や予定の記載があるゲームには、印とお知らせへのリンクをつけています（毎日自動で読んでいるため、確かめるときはリンク先をご覧ください）。</li>
     </ul>
   </div>
 </section>
@@ -139,9 +163,12 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
   const vote = g => FORM + (g ? '&entry.848559723=' + encodeURIComponent(g.n) + '&entry.2098982539=' + encodeURIComponent(g.u) : '') + SRC;
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fmt = n => Number(n).toLocaleString('ja-JP');
+  const KL = {added: '開発元が日本語の追加を告知', added_w: '開発元のお知らせに日本語の記載', mt: '機械翻訳の日本語あり（開発元のお知らせ）', planned: '開発元が日本語対応の予定を告知'};
+  const kb = g => !g.k ? '' : `<a class="tag k" href="${esc(g.ku)}">${KL[g.k === 'added' && !g.ks ? 'added_w' : g.k] || ''}（${esc(g.kd)}）</a>`;
+  const gn = g => g.pg ? `<a class="gl" href="game/${g.a}/">${esc(g.n)}</a>` : esc(g.n);
   const added = (D.a || []).slice(-10).reverse();
   document.getElementById('added').innerHTML = added.length ? added.map(x => `
-      <li><div><div class="t">${esc(x.name)}</div><div class="m">${esc(x.date)}に日本語に対応${x.jr ? '（その前の日本語レビュー ' + fmt(x.jr) + '件）' : ''}</div></div>
+      <li><div><div class="t">${x.pg ? `<a class="gl" href="game/${x.id}/">${esc(x.name)}</a>` : esc(x.name)}</div><div class="m">${esc(x.date)}に日本語に対応${x.jr ? '（その前の日本語レビュー ' + fmt(x.jr) + '件）' : ''}</div></div>
         <a class="btn ghost" href="${esc(x.url)}">Steamで見る</a></li>`).join('') : '<li><div class="m">記録を始めたばかりです（' + esc(D.f) + '開始）。</div></li>';
   document.getElementById('voteAll').href = vote(null);
   document.getElementById('voteOther').href = vote(null);
@@ -152,7 +179,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
     <li class="row">
       <div class="no">${i + 1}</div>
       <div>
-        <div class="name">${esc(g.n)}${g.e ? '<span class="tag">早期アクセス</span>' : ''}</div>
+        <div class="name">${gn(g)}${g.e ? '<span class="tag">早期アクセス</span>' : ''}${kb(g)}</div>
         <div class="meta">${g.d ? '開発：' + esc(g.d) + '・' : ''}${esc(g.p || '')}</div>
         <div class="barline"><div class="bar"><i style="width:${Math.max(4, Math.round(g.j / max * 100))}%"></i></div>
           <span class="num">${fmt(g.j)}件 <small>好評 ${g.jp ?? '-'}%</small></span></div>
@@ -170,7 +197,7 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub)}
     const hit = k ? all.filter(g => g.n.toLowerCase().includes(k)) : all;
     const shown = hit.slice(0, k ? 60 : 30);
     list.innerHTML = shown.map(g => `
-      <li><div><div class="t">${esc(g.n)}</div>
+      <li><div><div class="t">${gn(g)}${kb(g)}</div>
         <div class="m">売れ筋${g.r}位・${esc(g.p || '')}・日本語レビュー ${g.j >= 200 ? fmt(g.j) + '件' : '200件未満'}</div></div>
         <a class="btn ghost" href="${esc(vote(g))}">投票</a></li>`).join('');
     count.textContent = hit.length ? `${hit.length}本中 ${shown.length}本を表示${hit.length > shown.length ? '（名前で絞り込めます）' : ''}` : '見つかりませんでした。下のフォームからゲーム名を書いて投票できます。';
