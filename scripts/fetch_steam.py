@@ -4,6 +4,7 @@
   data/steam_latest.json   最新の一覧（ページの元データ）
   data/history/YYYY-MM-DD.json  日ごとの記録（順位・日本語対応・レビュー数だけ）
   data/ja_added.json       前回は日本語なし → 今回は日本語ありになったゲームの記録（積み上げ）
+  data/ja_news.json        対応言語の欄に日本語がないゲームのうち、開発元のお知らせに日本語の追加・予定の記載があるもの
 公開されているストアのデータだけを使い、個人の情報は扱わない。
 """
 import datetime
@@ -13,6 +14,8 @@ import re
 import time
 import urllib.parse
 import urllib.request
+
+import ja_news
 
 UA = {"User-Agent": "Mozilla/5.0 (compatible; mouhitori-studio data bot)"}
 ROOT = os.path.join(os.path.dirname(__file__), "..", "data")
@@ -120,6 +123,18 @@ def main():
             added.append({"appid": r["appid"], "name": r["name"], "url": r["url"],
                           "date": now.strftime("%Y-%m-%d"), "ja_reviews_before": p.get("ja_reviews")})
 
+    # 開発元のお知らせ（Steamのニュース）で、日本語の追加・予定の記載を確かめる
+    news_path = os.path.join(ROOT, "ja_news.json")
+    news = json.load(open(news_path, encoding="utf-8")) if os.path.exists(news_path) else {}
+    targets = [r["appid"] for r in rows if r["sold_in_jp"] and not r["has_ja"]]
+    try:
+        news = ja_news.update(news, targets, now.strftime("%Y-%m-%d"), get=get)
+    except Exception as e:  # お知らせの確認に失敗しても、毎日の記録は止めない
+        print("ja_news skipped:", e)
+    keep = {str(a) for a in targets}
+    news = {k: v for k, v in news.items() if k in keep}
+    json.dump(news, open(news_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+
     json.dump({"fetched_at": now.strftime("%Y-%m-%d %H:%M"), "rows": rows},
               open(latest_path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     json.dump(added, open(added_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -128,7 +143,8 @@ def main():
     json.dump(hist, open(os.path.join(ROOT, "history", now.strftime("%Y-%m-%d") + ".json"), "w"),
               separators=(",", ":"))
     no_ja = [r for r in rows if r["sold_in_jp"] and not r["has_ja"]]
-    print(f"rows={len(rows)} no_ja={len(no_ja)} ja_added_total={len(added)}")
+    flagged = sum(1 for v in news.values() if v.get("st"))
+    print(f"rows={len(rows)} no_ja={len(no_ja)} ja_added_total={len(added)} ja_news_flagged={flagged}")
 
 
 if __name__ == "__main__":
