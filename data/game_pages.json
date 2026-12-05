@@ -1,12 +1,12 @@
 {
 "12210": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 12210,
 "n": "Grand Theft Auto IV: The Complete Edition",
 "u": "https://store.steampowered.com/app/12210/Grand_Theft_Auto_IV_The_Complete_Edition",
-"r": 204,
+"r": 207,
 "p": "¥2,200",
 "e": false,
 "j": 357,
@@ -16,12 +16,12 @@
 },
 "22370": {
 "first": "2026-11-30",
-"last": "2026-12-01",
+"last": "2026-12-06",
 "g": {
 "a": 22370,
 "n": "Fallout 3: Game of the Year Edition",
 "u": "https://store.steampowered.com/app/22370/Fallout_3_Game_of_the_Year_Edition",
-"r": 531,
+"r": 1873,
 "p": "¥2,199",
 "e": false,
 "j": 227,
@@ -31,15 +31,15 @@
 },
 "22380": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 22380,
 "n": "Fallout: New Vegas",
 "u": "https://store.steampowered.com/app/22380/Fallout_New_Vegas",
-"r": 1124,
+"r": 987,
 "p": "¥1,100",
 "e": false,
-"j": 350,
+"j": 351,
 "jp": 90,
 "d": "Obsidian Entertainment"
 }
@@ -82,12 +82,12 @@
 },
 "236850": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 236850,
 "n": "Europa Universalis IV",
 "u": "https://store.steampowered.com/app/236850/Europa_Universalis_IV",
-"r": 518,
+"r": 727,
 "p": "¥6,990",
 "e": false,
 "j": 326,
@@ -112,27 +112,27 @@
 },
 "244210": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 244210,
 "n": "Assetto Corsa",
 "u": "https://store.steampowered.com/app/244210/Assetto_Corsa",
-"r": 426,
+"r": 394,
 "p": "¥2,050",
 "e": false,
-"j": 488,
+"j": 490,
 "jp": 88,
 "d": "Kunos Simulazioni"
 }
 },
 "244850": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 244850,
 "n": "Space Engineers",
 "u": "https://store.steampowered.com/app/244850/Space_Engineers",
-"r": 540,
+"r": 460,
 "p": "¥3,150",
 "e": false,
 "j": 213,
@@ -142,12 +142,12 @@
 },
 "250900": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 250900,
 "n": "The Binding of Isaac: Rebirth",
 "u": "https://store.steampowered.com/app/250900/The_Binding_of_Isaac_Rebirth",
-"r": 330,
+"r": 301,
 "p": "¥1,480",
 "e": false,
 "j": 294,
@@ -163,12 +163,12 @@
 },
 "286160": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 286160,
 "n": "Tabletop Simulator",
 "u": "https://store.steampowered.com/app/286160/Tabletop_Simulator",
-"r": 469,
+"r": 393,
 "p": "¥2,300",
 "e": false,
 "j": 0,
@@ -229,12 +229,12 @@
 },
 "322170": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 322170,
 "n": "Geometry Dash",
 "u": "https://store.steampowered.com/app/322170/Geometry_Dash",
-"r": 490,
+"r": 447,
 "p": "¥580",
 "e": false,
 "j": 509,
@@ -244,27 +244,27 @@
 },
 "335300": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 335300,
 "n": "DARK SOULS™ II: Scholar of the First Sin",
 "u": "https://store.steampowered.com/app/335300/DARK_SOULS_II_Scholar_of_the_First_Sin",
-"r": 231,
+"r": 228,
 "p": "¥2,860",
 "e": false,
 "j": 622,
-"jp": 65,
+"jp": 64,
 "d": "FromSoftware, Inc."
 }
 },
 "359320": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 359320,
 "n": "Elite Dangerous",
 "u": "https://store.steampowered.com/app/359320/Elite_Dangerous",
-"r": 521,
+"r": 492,
 "p": "¥575",
 "e": false,
 "j": 278,
@@ -289,12 +289,12 @@
 },
 "448280": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 448280,
 "n": "Job Simulator",
 "u": "https://store.steampowered.com/app/448280/Job_Simulator",
-"r": 1103,
+"r": 1370,
 "p": "¥1,610",
 "e": false,
 "j": 0,
@@ -310,12 +310,12 @@
 },
 "457140": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 457140,
 "n": "Oxygen Not Included",
 "u": "https://store.steampowered.com/app/457140/Oxygen_Not_Included",
-"r": 641,
+"r": 611,
 "p": "¥2,480",
 "e": false,
 "j": 663,
@@ -325,12 +325,12 @@
 },
 "513710": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 513710,
 "n": "SCUM",
 "u": "https://store.steampowered.com/app/513710/SCUM",
-"r": 237,
+"r": 300,
 "p": "¥2,000",
 "e": false,
 "j": 497,
@@ -340,12 +340,12 @@
 },
 "573090": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 573090,
 "n": "Stormworks: Build and Rescue",
 "u": "https://store.steampowered.com/app/573090/Stormworks_Build_and_Rescue",
-"r": 1628,
+"r": 1189,
 "p": "¥2,800",
 "e": false,
 "j": 325,
@@ -376,15 +376,15 @@
 },
 "1237970": {
 "first": "2026-11-30",
-"last": "2026-12-04",
+"last": "2026-12-06",
 "g": {
 "a": 1237970,
 "n": "Titanfall® 2",
 "u": "https://store.steampowered.com/app/1237970/Titanfall_2",
-"r": 284,
+"r": 1338,
 "p": "¥3,000",
 "e": false,
-"j": 950,
+"j": 951,
 "jp": 79,
 "d": "Respawn Entertainment"
 }
@@ -406,12 +406,12 @@
 },
 "1437760": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 1437760,
 "n": "Peripeteia",
 "u": "https://store.steampowered.com/app/1437760/Peripeteia",
-"r": 1138,
+"r": 1481,
 "p": "¥2,758",
 "e": true,
 "j": 0,
@@ -427,12 +427,12 @@
 },
 "1645820": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 1645820,
 "n": "SurrounDead",
 "u": "https://store.steampowered.com/app/1645820/SurrounDead",
-"r": 1232,
+"r": 1014,
 "p": "¥1,400",
 "e": true,
 "j": 251,
@@ -442,12 +442,12 @@
 },
 "1966720": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 1966720,
 "n": "Lethal Company",
 "u": "https://store.steampowered.com/app/1966720/Lethal_Company",
-"r": 401,
+"r": 338,
 "p": "¥1,200",
 "e": true,
 "j": 617,
@@ -457,12 +457,12 @@
 },
 "2142790": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 2142790,
 "n": "Fields of Mistria",
 "u": "https://store.steampowered.com/app/2142790/Fields_of_Mistria",
-"r": 778,
+"r": 708,
 "p": "¥1,600",
 "e": false,
 "j": 252,
@@ -478,12 +478,12 @@
 },
 "2527160": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 2527160,
 "n": "Desktop Explorer",
 "u": "https://store.steampowered.com/app/2527160/Desktop_Explorer",
-"r": 1096,
+"r": 849,
 "p": "¥1,575",
 "e": false,
 "j": 0,
@@ -499,12 +499,12 @@
 },
 "2567870": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 2567870,
 "n": "Chained Together",
 "u": "https://store.steampowered.com/app/2567870/Chained_Together",
-"r": 305,
+"r": 277,
 "p": "¥464",
 "e": false,
 "j": 274,
@@ -520,13 +520,13 @@
 },
 "2749950": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 2749950,
 "n": "Esports Manager 2026",
 "u": "https://store.steampowered.com/app/2749950/Esports_Manager_2026",
-"r": 866,
-"p": "¥1,380",
+"r": 1000,
+"p": "¥2,300",
 "e": false,
 "j": 0,
 "jp": null,
@@ -541,12 +541,12 @@
 },
 "2863680": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 2863680,
 "n": "ZERO PARADES: Director's Cut",
 "u": "https://store.steampowered.com/app/2863680/ZERO_PARADES_Directors_Cut",
-"r": 523,
+"r": 544,
 "p": "¥3,984",
 "e": false,
 "j": 0,
@@ -562,12 +562,12 @@
 },
 "3109590": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 3109590,
 "n": "Cat Cafe Manager 2: Big City Bliss",
 "u": "https://store.steampowered.com/app/3109590/Cat_Cafe_Manager_2_Big_City_Bliss",
-"r": 1898,
+"r": 1925,
 "p": "¥2,975",
 "e": true,
 "j": 0,
@@ -583,12 +583,12 @@
 },
 "3164500": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 3164500,
 "n": "Schedule I",
 "u": "https://store.steampowered.com/app/3164500/Schedule_I",
-"r": 205,
+"r": 173,
 "p": "¥2,300",
 "e": true,
 "j": 381,
@@ -620,12 +620,12 @@
 },
 "3224600": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 3224600,
 "n": "Am I Nima",
 "u": "https://store.steampowered.com/app/3224600/Am_I_Nima",
-"r": 115,
+"r": 123,
 "p": "¥2,295",
 "e": false,
 "j": 0,
@@ -641,12 +641,12 @@
 },
 "4075620": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 4075620,
 "n": "Combolands: ローグライク・シティビルダー",
 "u": "https://store.steampowered.com/app/4075620/Combolands_ローグライクシティビルダー",
-"r": 1539,
+"r": 1391,
 "p": "¥1,350",
 "e": false,
 "j": 0,
@@ -662,12 +662,12 @@
 },
 "4259360": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 4259360,
 "n": "Milki Delivery：ミルキィの牛乳屋さん",
 "u": "https://store.steampowered.com/app/4259360/Milki_Deliveryミルキィの牛乳屋さん",
-"r": 1307,
+"r": 1464,
 "p": "¥800",
 "e": false,
 "j": 0,
@@ -683,7 +683,7 @@
 },
 "4262460": {
 "first": "2026-11-30",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 4262460,
 "n": "ROB RUN",
@@ -691,19 +691,19 @@
 "r": 2,
 "p": "無料",
 "e": true,
-"j": 472,
+"j": 471,
 "jp": 39,
 "d": "Kefir"
 }
 },
 "219740": {
 "first": "2026-12-02",
-"last": "2026-12-04",
+"last": "2026-12-06",
 "g": {
 "a": 219740,
 "n": "Don't Starve",
 "u": "https://store.steampowered.com/app/219740/Dont_Starve",
-"r": 1943,
+"r": 1912,
 "p": "¥1,010",
 "e": false,
 "j": 224,
@@ -728,12 +728,12 @@
 },
 "282140": {
 "first": "2026-12-03",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 282140,
 "n": "SOMA",
 "u": "https://store.steampowered.com/app/282140/SOMA",
-"r": 711,
+"r": 803,
 "p": "¥680",
 "e": false,
 "j": 227,
@@ -743,15 +743,15 @@
 },
 "1118200": {
 "first": "2026-12-03",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 1118200,
 "n": "People Playground",
 "u": "https://store.steampowered.com/app/1118200/People_Playground",
-"r": 1799,
+"r": 1682,
 "p": "¥1,010",
 "e": false,
-"j": 290,
+"j": 291,
 "jp": 97,
 "d": "mestiez"
 }
@@ -779,27 +779,27 @@
 },
 "1859910": {
 "first": "2026-12-03",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 1859910,
 "n": "活俠傳",
 "u": "https://store.steampowered.com/app/1859910/活俠傳",
-"r": 1303,
+"r": 1299,
 "p": "¥2,070",
 "e": false,
-"j": 639,
+"j": 640,
 "jp": 97,
 "d": "Obb Studio Inc."
 }
 },
 "221040": {
 "first": "2026-12-04",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 221040,
 "n": "BIOHAZARD 6",
 "u": "https://store.steampowered.com/app/221040/BIOHAZARD_6",
-"r": 298,
+"r": 378,
 "p": "¥497",
 "e": false,
 "j": 488,
@@ -809,12 +809,12 @@
 },
 "254700": {
 "first": "2026-12-04",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 254700,
 "n": "Biohazard 4 (2005)",
 "u": "https://store.steampowered.com/app/254700/Biohazard_4_2005",
-"r": 458,
+"r": 568,
 "p": "¥497",
 "e": false,
 "j": 453,
@@ -839,12 +839,12 @@
 },
 "1527950": {
 "first": "2026-12-04",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 1527950,
 "n": "Wartales",
 "u": "https://store.steampowered.com/app/1527950/Wartales",
-"r": 182,
+"r": 236,
 "p": "¥1,008",
 "e": false,
 "j": 200,
@@ -854,12 +854,12 @@
 },
 "231430": {
 "first": "2026-12-05",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 231430,
 "n": "Company of Heroes 2",
 "u": "https://store.steampowered.com/app/231430/Company_of_Heroes_2",
-"r": 1871,
+"r": 1550,
 "p": "¥2,350",
 "e": false,
 "j": 0,
@@ -875,27 +875,27 @@
 },
 "636480": {
 "first": "2026-12-05",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 636480,
 "n": "Ravenfield",
 "u": "https://store.steampowered.com/app/636480/Ravenfield",
-"r": 1912,
+"r": 1590,
 "p": "¥2,000",
 "e": true,
-"j": 236,
+"j": 235,
 "jp": 97,
 "d": "SteelRaven7"
 }
 },
 "1116050": {
 "first": "2026-12-05",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 1116050,
 "n": "Starminer",
 "u": "https://store.steampowered.com/app/1116050/Starminer",
-"r": 620,
+"r": 832,
 "p": "¥3,080",
 "e": true,
 "j": 0,
@@ -911,12 +911,12 @@
 },
 "1158850": {
 "first": "2026-12-05",
-"last": "2026-12-05",
+"last": "2026-12-06",
 "g": {
 "a": 1158850,
 "n": "大逆転裁判1＆2　-成歩堂龍ノ介の冒險と覺悟-",
 "u": "https://store.steampowered.com/app/1158850/大逆転裁判12_成歩堂龍ノ介の冒險と覺悟",
-"r": 1160,
+"r": 1671,
 "p": "¥1,996",
 "e": false,
 "j": 242,
@@ -943,6 +943,21 @@
 "ku": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144187833",
 "kq": "Fixed text with links going blank, with an error, in Chinese, Japanese and Korean translations.",
 "kt": "v0.6.0 - Nuclear Power, Logic networks, Configurable hotbar, Workshop blueprints"
+}
+},
+"223470": {
+"first": "2026-12-06",
+"last": "2026-12-06",
+"g": {
+"a": 223470,
+"n": "POSTAL 2",
+"u": "https://store.steampowered.com/app/223470/POSTAL_2",
+"r": 1948,
+"p": "¥120",
+"e": false,
+"j": 234,
+"jp": 92,
+"d": "Running With Scissors"
 }
 }
 }
