@@ -40,5 +40,19 @@
   "url": "https://store.steampowered.com/app/4075620/Combolands_ローグライクシティビルダー",
   "date": "2026-12-19",
   "ja_reviews_before": null
+ },
+ {
+  "appid": 3164500,
+  "name": "Schedule I",
+  "url": "https://store.steampowered.com/app/3164500/Schedule_I",
+  "date": "2026-12-25",
+  "ja_reviews_before": 382
+ },
+ {
+  "appid": 2853590,
+  "name": "Void War",
+  "url": "https://store.steampowered.com/app/2853590/Void_War",
+  "date": "2026-12-25",
+  "ja_reviews_before": null
  }
 ]
